@@ -16,7 +16,7 @@ Preview locally:  python3 -m http.server 8000   then open http://localhost:8000
 ## Before going live
 - Domain: everything assumes https://kevernlabs.com. Find/replace it if yours differs.
 - Email addresses (hello@, support@, privacy@, legal@, press@, accessibility@, security@) need to exist.
-- Fill in [Street Address], [City, State ZIP], [STATE] and [COUNTY] in privacy.html and terms.html.
+- Address, state (Kansas) and county (Johnson) are filled in privacy.html and terms.html.
 - The privacy policy promises: no recording of camera video, a parental gate on outbound links/purchases in kids' games,
   in-app account deletion, and AI providers that don't train on user data. Make sure each app actually does this.
 - Have a lawyer review privacy.html and terms.html, especially for the care/health apps.
