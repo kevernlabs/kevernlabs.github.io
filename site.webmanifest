@@ -1,0 +1,12 @@
+{
+  "name": "Kevern Labs",
+  "short_name": "Kevern Labs",
+  "icons": [
+    { "src": "/assets/logo.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/assets/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ],
+  "theme_color": "#0b0d1a",
+  "background_color": "#0b0d1a",
+  "display": "standalone",
+  "start_url": "/"
+}

@@ -1,0 +1,5 @@
+/* TEAM */
+Founder & Principal Inventor: Brent Kevern
+
+/* SITE */
+Built by hand: HTML, CSS and a little JavaScript. No trackers, no cookies.

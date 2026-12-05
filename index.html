@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevern Labs — Playful apps, games &amp; caring technology</title>
+  <meta name="description" content="Kevern Labs is an independent creative technology studio building joyful games, camera and AR play experiences for families, and thoughtful care technology for iPhone, iPad, Mac and connected devices.">
+  <meta name="keywords" content="Kevern Labs, iOS games, family games, AR games for kids, camera games, SceneKit, SpriteKit, caregiver app, indie game studio, Cheer Brigade">
+  <meta name="author" content="Kevern Labs">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kevernlabs.com/">
+  <meta name="theme-color" content="#0b0d1a">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kevern Labs">
+  <meta property="og:title" content="Kevern Labs — Playful apps, games &amp; caring technology">
+  <meta property="og:description" content="An independent studio inventing joyful games, whole-body camera play and caring technology.">
+  <meta property="og:url" content="https://kevernlabs.com/">
+  <meta property="og:image" content="https://kevernlabs.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kevern Labs">
+  <meta name="twitter:description" content="Joyful games, whole-body camera play and caring technology.">
+  <meta name="twitter:image" content="https://kevernlabs.com/assets/og-image.png">
+
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://kevernlabs.com/#org",
+        "name": "Kevern Labs",
+        "url": "https://kevernlabs.com/",
+        "logo": "https://kevernlabs.com/assets/apple-touch-icon.png",
+        "description": "Independent creative technology studio building games, family play experiences and care technology.",
+        "founder": { "@id": "https://kevernlabs.com/#founder" },
+        "email": "hello@kevernlabs.com",
+        "contactPoint": [{ "@type": "ContactPoint", "contactType": "customer support", "email": "support@kevernlabs.com", "url": "https://kevernlabs.com/support.html" }]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kevernlabs.com/#founder",
+        "name": "Brent Kevern",
+        "jobTitle": "Founder & Principal Inventor",
+        "worksFor": { "@id": "https://kevernlabs.com/#org" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kevernlabs.com/#site",
+        "url": "https://kevernlabs.com/",
+        "name": "Kevern Labs",
+        "publisher": { "@id": "https://kevernlabs.com/#org" }
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Cheer Brigade",
+        "gamePlatform": ["iPhone", "iPad"],
+        "operatingSystem": "iOS 17+",
+        "applicationCategory": "Game",
+        "genre": ["Arcade", "Strategy", "Holiday"],
+        "author": { "@id": "https://kevernlabs.com/#org" },
+        "description": "Direct swarms of elves to light up a snowy street, cheer up the Glums and finish the 24-night Advent calendar."
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Kevern Labs home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Kevern<b>Labs</b></span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="main" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="/#lab">The Lab</a></li>
+          <li><a href="/#experiments">Experiments</a></li>
+          <li><a href="/#founder">Founder</a></li>
+          <li><a href="/#process">Process</a></li>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">// Independent creative technology studio</div>
+        <h1>We invent <span class="shimmer">delight</span> for the people you love.</h1>
+        <p class="lede">Kevern Labs builds playful games, whole-body camera adventures for kids, magical things that live in your living room, and quietly brilliant technology for the families who care for each other.</p>
+        <div class="cta">
+          <a class="btn primary" href="#experiments">Explore the experiments →</a>
+          <a class="btn" href="#founder">Meet the founder</a>
+        </div>
+        <div class="readout" role="list">
+          <div role="listitem"><strong>20+</strong><span>Experiments built</span></div>
+          <div role="listitem"><strong>5</strong><span>Platforms, phone to Pi</span></div>
+          <div role="listitem"><strong>0</strong><span>Stock assets: art &amp; sound made in code</span></div>
+          <div role="listitem"><strong>100%</strong><span>Built to make someone smile</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAB BENCHES -->
+    <section id="lab">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">// The lab benches</div>
+          <h2>Six benches, one rule: it has to feel like magic.</h2>
+          <p>Every project starts as an experiment on one of these benches. The good ones graduate into apps; the great ones end up on the App Store.</p>
+        </div>
+        <div class="benches">
+          <article class="bench reveal" style="--c: var(--spark)">
+            <div class="ico" aria-hidden="true">🕹️</div>
+            <h3>Flipped-classic games</h3>
+            <p>What if you played the <em>other</em> side? We take the shape of a beloved arcade idea, turn it inside out, and build an all-new game with original characters, art and sound.</p>
+          </article>
+          <article class="bench reveal" style="--c: var(--rose)">
+            <div class="ico" aria-hidden="true">🧚</div>
+            <h3>Whole-body play</h3>
+            <p>Camera, AR and on-device vision games where kids jump, flap and dance instead of tapping, mirrored onto the family TV.</p>
+          </article>
+          <article class="bench reveal" style="--c: var(--plasma)">
+            <div class="ico" aria-hidden="true">🪄</div>
+            <h3>Living-room magic</h3>
+            <p>Projection mapping, AMOLED terrariums and Raspberry Pi tricks that make tiny characters appear to live in the real world.</p>
+          </article>
+          <article class="bench reveal" style="--c: var(--glow)">
+            <div class="ico" aria-hidden="true">💙</div>
+            <h3>Caring technology</h3>
+            <p>Calm, trustworthy tools for caregivers and families, including coordination apps and gentle sensor-based check-ins for loved ones who live alone.</p>
+          </article>
+          <article class="bench reveal" style="--c: var(--spark)">
+            <div class="ico" aria-hidden="true">🎓</div>
+            <h3>Learning tools</h3>
+            <p>Classroom and creative tools: activity builders for educators, and a songwriting game that teaches real music theory as you play.</p>
+          </article>
+          <article class="bench reveal" style="--c: var(--rose)">
+            <div class="ico" aria-hidden="true">🔧</div>
+            <h3>Maker tooling</h3>
+            <p>The instruments behind the lab, like a full ESP32 simulator for macOS that lets dozens of virtual boards talk Wi-Fi, ESP-NOW and Bluetooth LE with no hardware at all.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIMENTS -->
+    <section id="experiments">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">// Experiment log</div>
+          <h2>Out of the beaker</h2>
+          <p>A selection of what's bubbling at Kevern Labs, from shipping soon to still fizzing on the bench.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter experiments">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="games" aria-pressed="false">Games</button>
+          <button data-filter="play" aria-pressed="false">Family play</button>
+          <button data-filter="magic" aria-pressed="false">Living-room magic</button>
+          <button data-filter="care" aria-pressed="false">Care &amp; learning</button>
+          <button data-filter="tools" aria-pressed="false">Tools</button>
+        </div>
+
+        <div class="experiments">
+          <article class="exp reveal" data-cat="games">
+            <div class="exp-top">
+              <div class="exp-icon"><img src="/assets/apps/cheer-brigade.png" alt="Cheer Brigade app icon" width="64" height="64" loading="lazy"></div>
+              <div><div class="tag">EXP-024 · 3D arcade</div><h3>Cheer Brigade</h3></div>
+              <span class="status beta">Christmas 2026</span>
+            </div>
+            <p>Grumpy Glums are draining the cheer from Tinsel Hollow. Send swarms of elves house to house, recharge them at rainbows, cheer up the Glums and light every bulb across a 24-night Advent calendar.</p>
+            <div class="chips"><span>SceneKit 3D</span><span>iPhone · iPad</span><span>Advent campaign</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="games">
+            <div class="exp-top">
+              <div class="exp-icon"><img src="/assets/apps/robber-roundup.png" alt="Robber Roundup app icon" width="64" height="64" loading="lazy"></div>
+              <div><div class="tag">EXP-017 · Reverse maze chase</div><h3>Robber Roundup</h3></div>
+              <span class="status beta">In testing</span>
+            </div>
+            <p>You're not the one being chased. Command four guard ghosts defending a vault of gold from Mugsy, a masked burglar who grabs every nugget he can reach, and later his whole gang.</p>
+            <div class="chips"><span>SpriteKit</span><span>iPhone · iPad · Mac</span><span>Game Center</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="games">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#3d7a2f;--b:#8a5a2b">🐹</div>
+              <div><div class="tag">EXP-023 · Flipped whack-a-mole</div><h3>Mole Brigade</h3></div>
+              <span class="status proto">Prototype</span>
+            </div>
+            <p>Run the mole crew under Farmer Gus's garden: pop up, pull his veggies and duck before the mallet lands. Nobody gets hurt. A bonked mole just sees stars.</p>
+            <div class="chips"><span>SpriteKit</span><span>Art in code</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="games care">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#c2185b;--b:#7b1fa2">🎤</div>
+              <div><div class="tag">EXP-019 · Music career sim</div><h3>PopStar</h3></div>
+              <span class="status proto">Prototype</span>
+            </div>
+            <p>Go from bedroom dreamer to global superstar by writing real songs. Build beats, chords, bass, melody and lyrics, pitch to your agent and learn real music along the way. Every sound is synthesized live.</p>
+            <div class="chips"><span>Live synthesis</span><span>Music education</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="play">
+            <div class="exp-top">
+              <div class="exp-icon"><img src="/assets/apps/mist.png" alt="Mist app icon" width="64" height="64" loading="lazy"></div>
+              <div><div class="tag">EXP-021 · Story + camera games</div><h3>The Adventures of Mist</h3></div>
+              <span class="status beta">In development</span>
+            </div>
+            <p>A five-year-old fairy's home was wrecked by a snake. Her story pauses at just the right moments for camera games children play with their whole bodies, AirPlayed to the TV.</p>
+            <div class="chips"><span>Vision</span><span>Interactive story</span><span>TV play</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="play">
+            <div class="exp-top">
+              <div class="exp-icon"><img src="/assets/apps/dandelion-ride.png" alt="Dandelion Ride app icon" width="64" height="64" loading="lazy"></div>
+              <div><div class="tag">EXP-014 · Camera game</div><h3>Dandelion Ride</h3></div>
+              <span class="status beta">In testing</span>
+            </div>
+            <p>Seeds drift across the TV. When a child jumps and grabs one, they see <em>themselves</em> float up and away, holding on tight.</p>
+            <div class="chips"><span>Body tracking</span><span>SpriteKit</span><span>Screen mirroring</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="play">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#3949ab;--b:#ab47bc">🦋</div>
+              <div><div class="tag">EXP-015 · Camera flight</div><h3>Fairy Wings</h3></div>
+              <span class="status proto">Prototype</span>
+            </div>
+            <p>Glowing wings grow from everyone's shoulders and follow their arms. Flap hard enough, <em>together</em>, and the bedroom dissolves into a night flight to the fairy castle.</p>
+            <div class="chips"><span>Pose tracking</span><span>Cooperative play</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="play">
+            <div class="exp-top">
+              <div class="exp-icon"><img src="/assets/apps/fairy-finder.png" alt="Fairy Finder app icon" width="64" height="64" loading="lazy"></div>
+              <div><div class="tag">EXP-013 · AR hide &amp; seek</div><h3>Fairy Finder</h3></div>
+              <span class="status beta">In testing</span>
+            </div>
+            <p>A grown-up hides fairies at real spots in the room and writes a clue for each. Kids follow the clues and find them by pointing the iPad.</p>
+            <div class="chips"><span>ARKit</span><span>RealityKit</span><span>iPad</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="play">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#1a1a2e;--b:#4a148c">💃</div>
+              <div><div class="tag">EXP-016 · Projection dance</div><h3>Shadow Dancers</h3></div>
+              <span class="status proto">Prototype</span>
+            </div>
+            <p>Dance, and your silhouette is projected on the wall. Dance again and last time's shadow joins you, building a glowing troupe of yourself.</p>
+            <div class="chips"><span>Person segmentation</span><span>Projector</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="magic">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#263238;--b:#1b5e20">🪴</div>
+              <div><div class="tag">EXP-018 · Hardware illusion</div><h3>Terrarium</h3></div>
+              <span class="status proto">Prototype</span>
+            </div>
+            <p>A Raspberry Pi and a portrait AMOLED panel hidden in a terrarium. True black pixels switch off entirely, so the character appears to actually live inside.</p>
+            <div class="chips"><span>Raspberry Pi</span><span>AMOLED</span><span>Video pipeline</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="magic">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#311b92;--b:#004d40">🎭</div>
+              <div><div class="tag">EXP-020 · Projection mapping</div><h3>Theater Critters</h3></div>
+              <span class="status proto">On the bench</span>
+            </div>
+            <p>Little animated characters that live in your home theater: an elf peeks from behind the TV and something scurries across a shelf, themed to whatever film is playing.</p>
+            <div class="chips"><span>Projection mapping</span><span>Ambient characters</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="magic games">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#e65100;--b:#4a148c">🎃</div>
+              <div><div class="tag">EXP-007 · Seasonal series</div><h3>Halloween Lab</h3></div>
+              <span class="status proto">Seasonal</span>
+            </div>
+            <p>A cauldron of spooky experiments: ghostly footprints, haunted bubbles, atmospheric projections and 3D trick-or-treat games.</p>
+            <div class="chips"><span>SceneKit</span><span>Projection</span><span>Python</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="games play">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#f9a825;--b:#6d4c41">🐶</div>
+              <div><div class="tag">EXP-006 · Companion</div><h3>WanderPaw</h3></div>
+              <span class="status proto">Prototype</span>
+            </div>
+            <p>A 3D cartoon dog with a mind of its own, full of behaviors and ready to explore and travel the world with you.</p>
+            <div class="chips"><span>3D character</span><span>Behavior AI</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="care">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#0277bd;--b:#00897b">🤝</div>
+              <div><div class="tag">EXP-009 · Care coordination</div><h3>Seamless Caregiver</h3></div>
+              <span class="status beta">In development</span>
+            </div>
+            <p>A home base for family caregivers: appointments, connections with the person being cared for, guided caregiving journeys and multi-caregiver coordination, with a companion patient app.</p>
+            <div class="chips"><span>SwiftUI</span><span>Multilingual</span><span>Secure sharing</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="care">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#1a237e;--b:#26a69a">🕯️</div>
+              <div><div class="tag">EXP-011 · Gentle monitoring</div><h3>Vigil</h3></div>
+              <span class="status proto">On the bench</span>
+            </div>
+            <p>Ask "Is Dad okay today?" in plain language. Vigil answers calmly, drawing on a private mesh of home sensors that keep watch over loved ones who live alone.</p>
+            <div class="chips"><span>Conversational AI</span><span>Sensor mesh</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="care">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#5e35b1;--b:#1e88e5">🧩</div>
+              <div><div class="tag">EXP-008 · Classroom</div><h3>CVI Connect</h3></div>
+              <span class="status beta">In development</span>
+            </div>
+            <p>A toolkit for educators to create, run and assess activities with their students, including a visual block-based activity builder and an in-app coach.</p>
+            <div class="chips"><span>Blockly</span><span>Assessment</span><span>Education</span></div>
+          </article>
+
+          <article class="exp reveal" data-cat="tools">
+            <div class="exp-top">
+              <div class="exp-icon" style="--a:#37474f;--b:#00695c">📡</div>
+              <div><div class="tag">EXP-022 · Developer tool</div><h3>ESP32 Simulator</h3></div>
+              <span class="status proto">Internal tool</span>
+            </div>
+            <p>Run many simulated ESP32 boards on a Mac, talking over Wi-Fi, ESP-NOW and Bluetooth LE, with a live dashboard of serial consoles, LEDs and a draggable radio map.</p>
+            <div class="chips"><span>macOS</span><span>Arduino API</span><span>Networking</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section id="founder">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">// Principal inventor</div>
+          <h2>The person behind the beakers</h2>
+        </div>
+        <div class="founder">
+          <aside class="badge reveal" aria-label="Founder profile">
+            <div class="mono">Lab badge · No. 001</div>
+            <h3>Brent Kevern</h3>
+            <div class="role">Founder &amp; Principal Inventor</div>
+            <dl>
+              <dt>Builds</dt><dd>Games, camera &amp; AR play, care tech</dd>
+              <dt>Stack</dt><dd>Swift, SwiftUI, SceneKit, SpriteKit, ARKit, Vision, Raspberry Pi, ESP32</dd>
+              <dt>Ships to</dt><dd>iPhone, iPad, Mac, TV &amp; the real world</dd>
+              <dt>Motto</dt><dd>"If it doesn't make someone grin, it isn't done."</dd>
+            </dl>
+          </aside>
+          <div class="bio reveal">
+            <p>Brent Kevern founded Kevern Labs to do one thing really well: invent technology that makes people light up. His work moves between the playful and the profound. One week it's a swarm of 3D elves rescuing Christmas, the next it's a calm, trustworthy way for a family to know that an aging parent is safe at home.</p>
+            <p>Many Kevern Labs projects began as gifts for his own grandchildren. There's a camera game that lets kids grab a dandelion seed and float away, fairy wings that grow from their shoulders when they flap together, and an AR fairy hunt hidden around the living room. Those living-room experiments became the lab's design philosophy: get kids off the couch, put grown-ups in the story, and make the TV a window into somewhere magical.</p>
+            <p>On the games bench, Brent is building a series of <strong>flipped classics</strong>: original arcade games that ask "what if you played the other side?" In <em>Robber Roundup</em> you're the guards, not the thief. In <em>Mole Brigade</em> you're the moles. In <em>Cheer Brigade</em> you command the elves bringing light back to a gloomy street. Every character, sprite and sound effect is drawn and synthesized in code, so each game is completely original.</p>
+            <p>The same craft goes into his care technology. <em>Seamless Caregiver</em> helps families coordinate the care of someone they love, and <em>Vigil</em> explores how plain-language AI and a private sensor mesh could offer reassurance without intrusion. Brent is just as at home soldering a Raspberry Pi into a terrarium or simulating a fleet of ESP32 boards as he is tuning a game's difficulty curve.</p>
+            <p>Kevern Labs is small on purpose. It's a one-lab studio where ideas go from napkin sketch to a device in someone's hands in days, not quarters.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">// Method</div>
+          <h2>How an idea leaves the lab</h2>
+        </div>
+        <div class="process">
+          <div class="step reveal"><h3>Spark</h3><p>Start with a feeling: the gasp, the giggle, the sigh of relief. Then work backwards to the technology.</p></div>
+          <div class="step reveal"><h3>Prototype fast</h3><p>Build it on a real device the same day, because play can't be judged on paper.</p></div>
+          <div class="step reveal"><h3>Play-test hard</h3><p>Real families, real living rooms, plus automated bot players that run every level hundreds of times.</p></div>
+          <div class="step reveal"><h3>Polish &amp; ship</h3><p>Original art, original sound, privacy by default, then onto the App Store.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINCIPLES / FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">// Lab notes</div>
+          <h2>Frequently asked</h2>
+        </div>
+        <div class="faq reveal">
+          <details><summary>Do Kevern Labs games collect my child's data?</summary><p>Our games are designed to work without accounts, ads or tracking. Camera-based games process video on the device in real time; video isn't recorded or uploaded. See our <a href="/privacy.html">Privacy Policy</a> for details on each app.</p></details>
+          <details><summary>Are the games ad-free?</summary><p>Yes. We don't show third-party advertising in our games, and we never sell personal information.</p></details>
+          <details><summary>What devices do your apps run on?</summary><p>Most apps run on iPhone and iPad with iOS 17 or later. Several also run on Mac, and the camera games are designed to be mirrored or AirPlayed to a TV.</p></details>
+          <details><summary>I found a bug or have an idea. Where do I send it?</summary><p>Visit our <a href="/support.html">Support page</a> or email <a href="mailto:support@kevernlabs.com">support@kevernlabs.com</a>. Every message is read by a human, usually the founder.</p></details>
+          <details><summary>Do you take on collaborations or custom work?</summary><p>Occasionally, especially for projects involving play, learning, accessibility or care. Tell us about it at <a href="mailto:hello@kevernlabs.com">hello@kevernlabs.com</a>.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div>
+            <div class="eyebrow">// Open channel</div>
+            <h2>Have an idea worth bottling?</h2>
+            <p>Press, partnerships, play-testers and curious minds are all welcome. We'd love to hear from you.</p>
+          </div>
+          <ul class="contact-list">
+            <li><span class="k">General</span><a href="mailto:hello@kevernlabs.com">hello@kevernlabs.com</a></li>
+            <li><span class="k">Support</span><a href="mailto:support@kevernlabs.com">support@kevernlabs.com</a></li>
+            <li><span class="k">Privacy</span><a href="mailto:privacy@kevernlabs.com">privacy@kevernlabs.com</a></li>
+            <li><span class="k">Press</span><a href="mailto:press@kevernlabs.com">press@kevernlabs.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Kevern<b>Labs</b></span></a>
+          <p>Joyful games, whole-body play and caring technology, invented in a very small lab.</p>
+        </div>
+        <div><h4>Studio</h4><ul><li><a href="/#lab">The Lab</a></li><li><a href="/#experiments">Experiments</a></li><li><a href="/#founder">Founder</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+        <div><h4>Help</h4><ul><li><a href="/support.html">Support</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/accessibility.html">Accessibility</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Service</a></li><li><a href="/privacy.html#children">Children's Privacy</a></li></ul></div>
+      </div>
+      <div class="legal">
+        <span>© <span data-year>2026</span> Kevern Labs. All rights reserved.</span>
+        <span>Apple, iPhone, iPad, Mac and App Store are trademarks of Apple Inc.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>
